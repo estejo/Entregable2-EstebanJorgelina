@@ -1,0 +1,42 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+#resultadoNotas .card {
+  border-left: 4px solid #ff6600;
+}
+
+.btn-warning {
+  background-color: #ff6600;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #e65500;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+#resultados {
+  display: none; /* Al inicio oculto, aparece cuando haya datos */
+}
